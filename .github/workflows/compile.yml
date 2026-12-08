@@ -4,9 +4,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Install Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Enable Corepack
@@ -14,7 +14,9 @@ jobs:
           corepack enable
           corepack install
       - name: Install dependencies and build
-        run: corepack yarn install --immutable
+        run: |
+          corepack yarn install --immutable
+          corepack yarn build
       - name: Run tests
         run: |
           # See: https://chromium.googlesource.com/chromium/src/+/main/docs/security/apparmor-userns-restrictions.md

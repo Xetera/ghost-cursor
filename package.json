@@ -29,21 +29,21 @@
     "debug": "^4.4.3"
   },
   "devDependencies": {
-    "@swc/core": "^1.15.47",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@types/debug": "^4.1.13",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.1.2",
+    "@types/node": "^26.6.11",
     "husky": "^9.1.7",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "jest-puppeteer": "^11.0.0",
-    "puppeteer": "^25.4.0",
+    "puppeteer": "^26.0.0",
     "ts-node": "^10.9.2",
     "ts-standard": "^12.0.2",
     "typescript": "6"
   },
   "resolutions": {
-    "jest-environment-node": "30.4.1"
+    "jest-environment-node": "30.5.2"
   },
   "jest": {
     "verbose": true,
@@ -60,5 +60,5 @@
       "^.+\\.(t|j)sx?$": "@swc/jest"
     }
   },
-  "packageManager": "yarn@4.18.0"
+  "packageManager": "yarn@4.19.0"
 }
