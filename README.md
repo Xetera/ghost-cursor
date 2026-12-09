@@ -7,6 +7,26 @@ like the definitely-not-robot you are.
 
 > Oh yeah? Could a robot do _**this?**_
 
+<br clear="right">
+
+---
+
+<div align="center">
+
+<sub>Sponsored by</sub>
+
+<a href="https://undetect.com/partner/ghost-cursor#gh-light-mode-only"><img alt="Undetect" src="https://assets.undetect.io/logo.png" width="160"></a>
+<a href="https://undetect.com/partner/ghost-cursor#gh-dark-mode-only"><img alt="Undetect" src="https://assets.undetect.io/logo-white.png" width="160"></a>
+
+<p>
+  <strong>Enterprise stealth browser automation for teams that have outgrown DIY anti-bot patches.</strong><br>
+  Built-in native OS human mouse, scrolling, and keyboard (zero wrapper code), coherent real-device fingerprints, and Docker/Kubernetes scale. Works with Puppeteer, Playwright, and Selenium. <a href="https://undetect.com/partner/ghost-cursor">Learn more →</a>
+</p>
+
+</div>
+
+---
+
 ## Installation
 
 ```sh
