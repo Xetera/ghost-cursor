@@ -27,5 +27,7 @@ jobs:
         run: |
           corepack yarn install --immutable
           corepack yarn build
+      - name: Prepare README for npm
+        run: sed -i '/#gh-dark-mode-only">/d; s/#gh-light-mode-only">/">/' README.md
       - name: Publish to NPM
         run: npm publish
