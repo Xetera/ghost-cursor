@@ -23,6 +23,16 @@ like the definitely-not-robot you are.
   Built-in native OS human mouse, scrolling, and keyboard (zero wrapper code), coherent real-device fingerprints, and Docker/Kubernetes scale. Works with Puppeteer, Playwright, and Selenium. <a href="https://undetect.com/partner/ghost-cursor">Learn more →</a>
 </p>
 
+<br>
+
+<a href="https://byteful.com/?utm_source=github&amp;utm_medium=github-sponsor&amp;utm_campaign=ghost_cursor_github_sponsorship#gh-light-mode-only"><img alt="Byteful" src=".github/assets/byteful-light.svg" width="160"></a>
+<a href="https://byteful.com/?utm_source=github&amp;utm_medium=github-sponsor&amp;utm_campaign=ghost_cursor_github_sponsorship#gh-dark-mode-only"><img alt="Byteful" src=".github/assets/byteful-dark.svg" width="160"></a>
+
+<p>
+  <strong>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools.</strong><br>
+  Use code <code>GHOSTCURSOR10</code>: 10% off residential proxies. <a href="https://byteful.com/?utm_source=github&amp;utm_medium=github-sponsor&amp;utm_campaign=ghost_cursor_github_sponsorship">Learn more →</a>
+</p>
+
 </div>
 
 ---
